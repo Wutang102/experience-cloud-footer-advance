@@ -1,0 +1,154 @@
+<apex:page showHeader="false" sidebar="false" standardStylesheets="false">
+    <html>
+        <head>
+            <style>
+                 @font-face {
+                    font-family: 'proxima-nova';
+                    src: url('https://use.typekit.net/af/efe4a5/00000000000000007735e609/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&amp;fvd=n4&amp;v=3') format('woff2'),
+                         url('https://use.typekit.net/af/efe4a5/00000000000000007735e609/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&amp;fvd=n4&amp;v=3') format('woff'),
+                         url('https://use.typekit.net/af/efe4a5/00000000000000007735e609/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&amp;fvd=n4&amp;v=3') format('opentype');
+                    font-display: auto;
+                    font-style: normal;
+                    font-weight: 400;
+                    font-stretch: normal;
+                }
+               
+                body {
+                    margin: 0;
+                    padding: 0;
+                    display: flex;
+                    flex-direction: column;
+                    height: auto;
+                    font-family: 'proxima-nova', sans-serif;
+                }
+                .content {
+                    flex: 1;
+                    padding: 20px;
+                }
+                .footer {
+                    background-color: #002A2F;
+                    position: fixed;
+                    color: #fff;
+                    padding-right: 80px;
+                    padding-top: 20px;
+                    padding-bottom: 20px;
+                    padding-left: 80px;
+                    width: 100%;
+                    height: 100%;
+                    box-sizing: border-box;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-end;
+                    flex-direction: block;
+                }
+                .logo {
+                    display: flex;
+                    margin-bottom: 20px;
+                    margin-top: 10px;
+                    margin-right: 20px;
+                    height:65 px;
+                    width: auto;
+                    
+                }
+                .logo2 {
+                    width: 30px; /* Adjust the maximum width of the logo */
+                    height: auto;
+                    padding-bottom: 60px;
+                    padding-left: 150px;
+                 
+                    
+                    
+                }
+                .contact {
+                    display: flex;
+                    align-items: center;
+                    color: #fff;
+                    font-size: 16px;
+                    margin-bottom: 5px;
+                    margin-right: 20px;
+                }
+                .phone-icon {
+                    margin-left: 10px;
+                    padding-right: 10px;
+                    
+                }
+                .right-column {
+                    display: flex;
+                    margin-bottom: 10px;
+                }
+                .links {
+                    text-align: right;
+                    margin-bottom: 10px;
+                    font-size: 14px;
+                }
+                .links a {
+                    color: #fff;
+                    margin-left: 20px;
+                    text-decoration: underline;
+                }
+                
+                
+                
+                
+                    
+              /*   .links:hover a{
+                    color: #BFEC62;
+                }*/
+                
+                 @media screen and (max-width: 600px) {
+                    .logo2 {
+                        margin-left: 10px; /* Adjust the margin to move it under the logo */
+                        margin-top: 10px; /* Add margin-top for spacing */
+                        float: left;
+                    }
+                    .footer{
+                        height: auto;
+                        padding: 10px;
+                       
+                    }
+                    .links{
+                        margin-left: 10px;
+                        float: left;
+                    }
+                    .logo{
+                        margin-right: 10px;
+                    }
+                }
+            </style>
+        </head>
+        <body>
+                       
+            <div class="footer">
+                <div>
+                    <!-- Logo and Phone Numbers -->
+                   <div class="logo">
+                    <apex:image url="{! URLFOR($Resource.footerMaineFundingNetworkLogo)}"/>
+                    </div>
+                    <div class="contact">
+                        <span class="phone-icon"> <apex:image url="{! URLFOR($Resource.footerPhoneIcon)}"/></span> 207-620-3568
+                    </div>
+                    <div class="contact">
+                        <span class="phone-icon"><apex:image url="{! URLFOR($Resource.footerTTYicon)}"/></span> 207-626-2717 
+                    </div>
+                    <div class="contact">
+                        <span class="phone-icon"><apex:image url="{! URLFOR($Resource.footerEmailIcon)}"/></span> support@mainefundingnetwork.com
+                    </div>
+                </div>
+                <div>
+               
+                 <div class="logo2">
+                    <!-- Logo 2 -->
+                    <apex:image url="{! URLFOR($Resource.footerFameLogo)}"/>
+                 </div>
+                 <div class="links">
+                    <!-- Copyright, Terms and Conditions, and Privacy Links -->
+                    &copy; {!YEAR(TODAY())} Maine Funding Network <span class="link a"><a href="https://www.famemaine.com/privacypolicies/">Privacy Policy</a></span>
+                    
+                    
+                </div>
+              
+            </div>
+            </div>
+        </body>
+    </html>
+</apex:page>
